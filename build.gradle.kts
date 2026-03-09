@@ -13,8 +13,10 @@ plugins {
     id("org.jetbrains.kotlin.jvm") version "2.1.21" apply false
 }
 
-buildscript {
-    dependencies {
-        classpath("com.google.gms:google-services:4.4.2")
-    }
-}
+// Google Services plugin removed for security
+// If you need Firebase, add your own google-services.json and uncomment
+// buildscript {
+//     dependencies {
+//         classpath("com.google.gms:google-services:4.4.2")
+//     }
+// }

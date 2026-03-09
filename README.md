@@ -1,120 +1,105 @@
-> [!NOTE]
-> ~~A new version is currently being developed that will fix most of the errors contained in the latest versions of the application.
-> Release time: unknown.~~
+# Nebula IDE
 
-# Cosmic IDE
+[![License](https://img.shields.io/github/license/Twiggieedev/Nebula-IDE)](https://github.com/Twiggieedev/Nebula-IDE/blob/main/LICENSE)
+[![Total downloads](https://img.shields.io/github/downloads/Twiggieedev/Nebula-IDE/total)](https://github.com/Twiggieedev/Nebula-IDE/releases)
 
-[![License](https://img.shields.io/github/license/Cosmic-Ide/Cosmic-Ide)](https://github.com/Cosmic-Ide/Cosmic-Ide/blob/main/LICENSE)
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/94a4082a551c496cae031bcdb6f2040d)](https://codacy.com/gh/Cosmic-Ide/Cosmic-Ide/dashboard)
-[![Total downloads](https://img.shields.io/github/downloads/Cosmic-Ide/Cosmic-Ide/total)](https://github.com/Cosmic-Ide/Cosmic-Ide/releases)
-[![Discord](https://img.shields.io/discord/867985135931383809)](https://discord.gg/8Gu6YCq2eS)
-[![Telegram](https://img.shields.io/badge/Telegram-join-blue)](https://t.me/cosmicide)
-[![F-Droid (including pre-releases)](https://img.shields.io/f-droid/v/org.cosmicide)](https://f-droid.org/packages/org.cosmicide)
-![GitHub Repo stars](https://img.shields.io/github/stars/Cosmic-IDE/Cosmic-IDE)
+**A next-gen IDE for JVM development on Android.**
 
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-alt="Get it on F-Droid"
-height="80">](https://f-droid.org/packages/org.cosmicide)
-
-A next-gen IDE for JVM development on Android.
+> ℹ️ **Fork Notice:** Nebula IDE is a fork of [Cosmic IDE](https://github.com/Cosmic-Ide/Cosmic-IDE), continuing development with a focus on modernization, security, and LLM-powered agentic features.
 
 ## Description
 
-Cosmic IDE is a powerful and feature-rich IDE for JVM development on Android. It is built on top of the latest tools, and offers a wide range of features that make it the perfect tool for developers who want to build high-quality, bug-free applications without needing a computer.
-
-## Screenshots
-
-<p align="center">
-
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/9.png">
-<img width="125" height="250" src="https://raw.githubusercontent.com/Cosmic-Ide/Cosmic-Ide/main/fastlane/metadata/android/en-US/images/phoneScreenshots/10.png">
-
-</p>
-
-
-## Installation
-
-Currently, Cosmic IDE is in active development. You can download the latest debug app build
-from [here](https://nightly.link/Cosmic-Ide/Cosmic-IDE/workflows/android/main/app-universal.zip).
-
-If you find any bugs, please report them on our [Discord server](https://discord.gg/8Gu6YCq2eS) or open an issue on GitHub.
+Nebula IDE is a powerful and feature-rich IDE for JVM development on Android. It supports Java 17 and Kotlin 2.1 (K2 compiler), with fast incremental compilation, code completion, and integrated dependency management.
 
 ## Features
 
-- Supports Java 17 and Kotlin 2.1 (K2 compiler)
-- Plugin support (plugins can be written in Java or Kotlin)
-- Git integration
-- Fast incremental compilation
-- Integrated dependency management
-- Code completion for Java and Kotlin
-- Google Gemini AI chatbot
-- Syntax highlighting
-- Execution of programs
-- Code navigation
-- Support for custom fonts and ligatures
-- Highly customizable editor
-- Google Java Format and ktfmt integration
-- Support for plugins
-- Highly customizable
-- High-performance code editor (Sora Editor)
-- Code navigation
-- Bytecode Disassembler
-- Backup and restore
-- Material You Design
-- Modern UI with prebuilt themes
-- Dark mode (and light mode)
+- **Java 17 & Kotlin 2.1** - K2 compiler support
+- **Plugin system** - Extensible with Java/Kotlin plugins
+- **Git integration** - Clone, commit, push, pull
+- **Fast incremental compilation** - D8/R8 dexing
+- **Dependency management** - Maven/JitPack integration
+- **Code completion** - Java and Kotlin with LSP-like features
+- **AI chat integration** - Gemini-powered assistant
+- **Syntax highlighting** - Tree-sitter based
+- **Code formatting** - Google Java Format, ktfmt
+- **Bytecode disassembler** - Inspect compiled classes
+- **Material You design** - Modern Android UI
 
-## Benefits
+## Screenshots
 
-- Faster and more efficient development
-- Reduced errors and warnings
-- Improved code readability and maintainability
-- Easier development experience
+*(Coming soon)*
 
-## Contribution Guidelines
+## Installation
 
-We welcome contributions from everyone. If you have any ideas for features or improvements, please open an issue or submit a pull request.
+### Prerequisites
 
-## Donate
+1. **Android SDK** - API 26+ (Android 8.0)
+2. **JDK 17+** - For building the project
+3. **Gemini API Key** - For AI features (optional)
 
-If you appreciate the work that has been put into Cosmic IDE, you can donate to support the developers:
+### Setup
 
-[![Become a Patron](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://patreon.com/cosmicide)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Twiggieedev/Nebula-IDE.git
+   cd Nebula-IDE
+   ```
 
-## Acknowledgment
+2. Create your secrets configuration:
+   ```bash
+   cp secrets.properties.example secrets.properties
+   ```
+   
+3. Edit `secrets.properties` and add your Gemini API key:
+   ```properties
+   GEMINI_API_KEY=your_api_key_here
+   ```
 
-We would like to thank the following projects and their maintainers for their work, which has been used in Cosmic IDE:
+4. Build the project:
+   ```bash
+   ./gradlew assembleDevDebug
+   ```
 
-- [Iyxan23](https://github.com/Iyxan23) for the app icon!
-- [Sora Editor](https://github.com/Rosemoe/sora-editor) licensed under the GNU Lesser General Public License v2.1
-- [CodeAssist Kotlin code completion](https://github.com/tyron12233/CodeAssist/tree/main/kotlin-completion) licensed under GNU GPL-v3
-- [NB Javac Android](https://github.com/AndroidIDEOfficial/nb-javac-android) licensed under GNU GPL-v2
-- [Android Tree Sitter](https://github.com/AndroidIDEOfficial/android-tree-sitter) licensed under LGPL-v2.1
-- [SSVM](https://github.com/xxDark/SSVM) licensed under the MIT License
-- [ModernAndroidPreferences](https://github.com/Maxr1998/ModernAndroidPreferences) licensed under the Apache License 2.0
-- [TreeView](https://github.com/lzhiyong/TreeView) licensed under the Apache License 2.0
-- and many more.
+### Download
 
-## Contributions
+Download the latest release from [Releases](https://github.com/Twiggieedev/Nebula-IDE/releases).
 
-[![Contributors](https://contrib.rocks/image?repo=Cosmic-Ide/Cosmic-IDE)](https://github.com/Cosmic-Ide/Cosmic-IDE/graphs/contributors)
+## Contributing
+
+Contributions are welcome! Please read our contributing guidelines before submitting PRs.
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ## License
 
-Cosmic IDE is licensed under the GNU GPL-v3 License.
+Nebula IDE is licensed under the **GNU General Public License v3.0** - see the [LICENSE](LICENSE) file for details.
+
+This project is a fork of Cosmic IDE, which is also licensed under GPL-3.0.
+
+## Acknowledgments
+
+### Original Project
+
+- [Cosmic IDE](https://github.com/Cosmic-Ide/Cosmic-IDE) - The original project this was forked from
+
+### Libraries & Projects
+
+- [Sora Editor](https://github.com/Rosemoe/sora-editor) - High-performance code editor
+- [NB Javac Android](https://github.com/AndroidIDEOfficial/nb-javac-android) - Java compiler for Android
+- [Android Tree Sitter](https://github.com/AndroidIDEOfficial/android-tree-sitter) - Syntax highlighting
+- [SSVM](https://github.com/xxDark/SSVM) - Virtual machine
+- [kotlinc-android](https://github.com/Cosmic-Ide/kotlinc-android) - Kotlin compiler for Android
+- And many more...
 
 ## Contact
 
-If you have any questions or feedback, please contact us at:
+- **Issues:** [GitHub Issues](https://github.com/Twiggieedev/Nebula-IDE/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/Twiggieedev/Nebula-IDE/discussions)
 
-- [Discord](https://discord.gg/8Gu6YCq2eS)
-- [Telegram](https://t.me/cosmicide)
-- [Email Address](mailto:purwarpranav80@gmail.com)
+---
+
+*Where code is born.* 🌌

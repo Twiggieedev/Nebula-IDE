@@ -8,7 +8,8 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("com.google.gms.google-services")
+    // Firebase services disabled - use your own google-services.json if needed
+    // id("com.google.gms.google-services")
 }
 
 android {
@@ -17,24 +18,30 @@ android {
 
     defaultConfig {
         val commit = getGitCommit()
-        val GEMINI_API_KEY = "AIzaSyDR-8pmVxLaZHsQM0M5aw4gmyjxnU7ljNo"
+        val secretsFile = rootProject.file("secrets.properties")
+        val secrets = if (secretsFile.exists()) {
+            java.util.Properties().apply { load(secretsFile.inputStream()) }
+        } else {
+            System.getProperties()
+        }
+        val geminiApiKey = secrets.getProperty("GEMINI_API_KEY", "")
 
-        applicationId = "org.cosmicide"
+        applicationId = "dev.nebulaide"
         minSdk = 26
         targetSdk = 36
-        versionCode = 25
-        versionName = "2.0.5"
+        versionCode = 1
+        versionName = "1.0.0"
         buildConfigField("String", "GIT_COMMIT", "\"$commit\"")
-        buildConfigField("String", "GEMINI_API_KEY", "\"$GEMINI_API_KEY\"")
+        buildConfigField("String", "GEMINI_API_KEY", "\"$geminiApiKey\"")
     }
 
     signingConfigs {
-        getByName("debug") {
-            storeFile = file("keystore.keystore")
-            storePassword = "rewrite"
-            keyAlias = "rewrite"
-            keyPassword = "rewrite"
-        }
+        // Debug signing uses default debug keystore
+        // For release, create your own keystore and configure via secrets.properties:
+        // KEYSTORE_PATH=path/to/keystore
+        // KEYSTORE_PASSWORD=xxx
+        // KEY_ALIAS=xxx
+        // KEY_PASSWORD=xxx
     }
 
     buildTypes {

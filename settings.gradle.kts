@@ -24,7 +24,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CosmicIDE"
+rootProject.name = "NebulaIDE"
 
 include(":app")
 include(":build-tools")
